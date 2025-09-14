@@ -1,9 +1,12 @@
 {
-  "name": "typescript-hello-world",
+  "name": "create-typescript-hello-world",
   "version": "1.0.0",
-  "description": "TypeScript Hello World",
-  "main": "dist/index.js",
+  "description": "A TypeScript project template with ESLint, esbuild, and Prettier",
+  "main": "index.js",
   "type": "commonjs",
+  "bin": {
+    "create-typescript-hello-world": "./index.js"
+  },
   "scripts": {
     "build": "node esbuild.config.js",
     "build:watch": "node esbuild.config.js --watch",
@@ -19,22 +22,21 @@
   },
   "keywords": [
     "typescript",
+    "template",
+    "create",
     "eslint",
     "esbuild",
-    "prettier"
+    "prettier",
+    "boilerplate",
+    "starter"
   ],
   "author": "",
   "license": "MIT",
+  "dependencies": {
+    "fs-extra": "^11.1.1"
+  },
   "devDependencies": {
-    "@eslint/js": "^9.35.0",
-    "@types/node": "^24.4.0",
-    "@typescript-eslint/eslint-plugin": "^8.43.0",
-    "@typescript-eslint/parser": "^8.43.0",
-    "esbuild": "^0.25.9",
-    "eslint": "^9.35.0",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-prettier": "^5.5.4",
-    "prettier": "^3.6.2",
-    "typescript": "^5.9.2"
+    "@types/fs-extra": "^11.0.1",
+    "@types/node": "^24.4.0"
   }
 }

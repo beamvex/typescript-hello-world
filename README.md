@@ -1,6 +1,6 @@
-# TypeScript Project with ESLint, esbuild, and Prettier
+# create-typescript-hello-world
 
-A modern TypeScript project setup with linting, building, and formatting tools.
+A TypeScript project template generator with ESLint, esbuild, and Prettier pre-configured.
 
 ## 🚀 Features
 
@@ -10,24 +10,34 @@ A modern TypeScript project setup with linting, building, and formatting tools.
 - **Prettier** - Code formatting
 - **Node.js** - Runtime environment
 
-## 📁 Project Structure
+## 🚀 Usage
+
+Create a new TypeScript project using npx:
+
+```bash
+npx create-typescript-hello-world my-project
+cd my-project
+npm install
+npm run dev
+```
+
+## 📁 Generated Project Structure
 
 ```
-products/
+my-project/
 ├── src/
-│   ├── index.ts          # Main application entry point
-│   └── utils.ts          # Utility functions
+│   └── index.ts          # Main application entry point
 ├── dist/                 # Build output (generated)
 ├── esbuild.config.js     # esbuild configuration
 ├── tsconfig.json         # TypeScript configuration
-├── .eslintrc.js          # ESLint configuration
+├── eslint.config.js      # ESLint configuration
 ├── .prettierrc           # Prettier configuration
 ├── .prettierignore       # Prettier ignore patterns
 ├── .gitignore            # Git ignore patterns
 └── package.json          # Project dependencies and scripts
 ```
 
-## 🛠️ Available Scripts
+## 🛠️ Available Scripts in Generated Project
 
 ### Development
 - `npm run dev` - Start development with file watching
@@ -46,28 +56,6 @@ products/
 
 ### Running
 - `npm start` - Run the built application
-
-## 🚀 Getting Started
-
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-2. Build the project:
-   ```bash
-   npm run build
-   ```
-
-3. Run the application:
-   ```bash
-   npm start
-   ```
-
-4. For development with auto-rebuild:
-   ```bash
-   npm run dev
-   ```
 
 ## 🔧 Configuration
 
